@@ -103,6 +103,7 @@ Emit when ending connection with bancho IRC server.
 
 ### close
 Emit when closing connection with bancho IRC server.\
+**Type**: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)\
 **Args**:
 * hadError: [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean)
 * reason?: [String?](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
@@ -116,3 +117,67 @@ Parameters
 * type: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 * args: [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)>
 * raw: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+# Method
+
+### .login({ username, password })
+Self describe.\
+**Type**: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)\
+Parameters
+* username: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+* password: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+### .disconnect()
+Disconnect and terminate connection with bancho IRC server
+
+### .send(channel, message)
+Send a message to a given destination.\
+Return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), resolves when the message is processed
+**Type**: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)\
+Parameters
+* channel: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+* message: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+### .pm(channel, message)
+Send a message to a given user.\
+This is exactly the same as .send()\
+Return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), resolves when the message is processed\
+**Type**: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)\
+Parameters
+* channel: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+* message: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+### .createMultiplayer(title)
+Create a multiplayer channel\
+This also emit multiplayerCreated event on lobby created\
+Return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), resolve with [banchoLobby](https://github.com/tawan475/bancho.js/wiki/banchoLobby) when the message is processed\
+**Type**: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+### .join(channel)
+Join a multiplayer channel\
+Return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), resolve with when the message is processed\
+**Type**: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+### .leave(channel)
+Leave a multiplayer channel\
+Return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), resolve with when the message is processed\
+**Type**: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+### .getChannel(name)
+returns A [banchoLobby](https://github.com/tawan475/bancho.js/wiki/banchoLobby), If the channel is not joined, return false.\
+**Type**: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+### _sendMessage(message)
+**DO NOT USE UNLESS YOU KNOW WHAT ARE YOU DOING**\
+Send raw message to bancho IRC server\
+this may be a PRIVMSG, JOIN, PART commands etc...\
+Return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), resolves when the message is processed\
+**Type**: [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+# Properties
+
+### username
+Return with bot's account username
+
+### random
+Return with random string of characters to bypass anti-spam
