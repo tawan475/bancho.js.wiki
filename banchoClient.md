@@ -140,7 +140,7 @@ Parameters
 
 ### .pm(channel, message)
 Send a message to a given user.\
-This is exactly the same as .send()\
+This is exactly the same as [.send()](https://github.com/tawan475/bancho.js/wiki/banchoClient#sendchannel-message)\
 Return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), resolves when the message is processed\
 **Type**: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)\
 Parameters
