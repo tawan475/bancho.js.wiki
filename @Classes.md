@@ -4,4 +4,4 @@ There are currently 3 classes
 
 ### [banchoLobby](https://github.com/tawan475/bancho.js/wiki/banchoLobby)
 
-### BanchoRegex
+### [banchoRegex](https://github.com/tawan475/bancho.js/wiki/bachoRegex)
