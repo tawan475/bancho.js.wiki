@@ -1,6 +1,6 @@
 There are currently 3 classes
 
-### BanchoClient
+### [banchoClient](https://github.com/tawan475/bancho.js/wiki/banchoClient)
 
 ### BanchoLobby
 
